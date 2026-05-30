@@ -1,0 +1,8 @@
+builders:
+  sqlite_ultra_builder:
+    import: "package:sqlite_ultra/lib_generator/sqlite_ultra_generator.dart"
+    builder_factories: ["sqliteUltraBuilder"]
+    build_extensions: {".dart": [".sqlite_ultra.dart"]}
+    auto_apply: dependents
+    build_to: source
+    applies_builders: ["source_gen|combining_builder"]

@@ -1,0 +1,28 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.sqlite_ultra.dart"
+    - lib_generator/**
+  errors:
+    missing_required_param: error
+    missing_return: error
+    todo: ignore
+
+linter:
+  rules:
+    # Enforce documentation on all public APIs
+    public_member_api_docs: true
+    # Prefer const constructors
+    prefer_const_constructors: true
+    # Prefer final fields
+    prefer_final_fields: true
+    # Avoid print in production code
+    avoid_print: true
+    # Use super parameters
+    use_super_parameters: true
+    # Prefer single quotes
+    prefer_single_quotes: true
+    # Sort pub dependencies
+    sort_pub_dependencies: true
