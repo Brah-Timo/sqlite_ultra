@@ -27,6 +27,11 @@ boilerplate.
 
 ---
 
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/d8397876-e897-4e1e-8628-30ac495701fb" />
+
+
+
 ## 🚀 Quick Start
 
 ### 1. Installation
